@@ -9,8 +9,8 @@ clause that quietly reveals the speaker caused it themselves.
 import os
 
 LINE = (
-    "I missed the deadline because I emailed the draft to myself at "
-    "midnight, then flagged my own email as spam."
+    "I sent it before the deadline, but your spam filter read it first "
+    "and, honestly, made the right call."
 )
 
 
